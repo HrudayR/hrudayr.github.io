@@ -95,13 +95,13 @@ We could not find a dataset with realistic jigsaw-shaped pieces, so we built our
 
 We tested five setups. Each one changes a single thing, so we can see what makes the difference.
 
-| Exp. | Shape info      | Texture info         | Solver      | Pieces placed correctly |
-| ---- | --------------- | -------------------- | ----------- | :---------------------: |
-| 1    | None (baseline) | Raw edge pixels      | Transformer |           53%           |
-| 2    | Fourier         | Fixed filters        | Simple      |           32%           |
-| 3    | Fourier         | Fixed filters        | Transformer |           60%           |
-| 4    | Fourier         | Learnable network    | Simple      |           44%           |
-| 5    | Fourier         | Learnable network    | Transformer |         **70%**         |
+| Exp. | Shape info      | Texture info      | Solver      | Pieces placed correctly |
+| ---- | --------------- | ----------------- | ----------- | :---------------------: |
+| 1    | None (baseline) | Raw edge pixels   | Transformer |           53%           |
+| 2    | Fourier         | Fixed filters     | Simple      |           32%           |
+| 3    | Fourier         | Fixed filters     | Transformer |           60%           |
+| 4    | Fourier         | Learnable network | Simple      |           44%           |
+| 5    | Fourier         | Learnable network | Transformer |         **70%**         |
 
 ---
 
