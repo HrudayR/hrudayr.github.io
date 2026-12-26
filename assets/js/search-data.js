@@ -414,6 +414,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/fft_accelerator/";
+            },},{id: "projects-automated-jigsaw-puzzle-solver",
+          title: 'Automated Jigsaw Puzzle Solver',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/jigsaw_puzzle_solver/";
             },},{id: "projects-real-time-posterization-filter-on-fpga",
           title: 'Real-Time Posterization Filter on FPGA',
           description: "",
