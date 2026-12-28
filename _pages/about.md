@@ -28,6 +28,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an electrical engineer working at the intersection of machine learning and hardware — the kind of problems where algorithms meet silicon, and clever design choices on one side unlock performance on the other. My core interest is in making modern ML models run faster, smaller, and smarter on resource-constrained devices.I find deep satisfaction in translating a computational bottleneck into a parallel dataflow, or collapsing an expensive operation into lookup tables or custom logic.
+I'm an electrical engineer working at the intersection of machine learning and hardware — the kind of problems where algorithms meet silicon, and clever design choices on one side unlock performance on the other. My core interest is in making modern ML models run faster, smaller, and smarter on resource-constrained devices. I find deep satisfaction in translating a computational bottleneck into a parallel dataflow, or collapsing an expensive operation into simple digital logic.
 
-Always happy to chat about machine learning, FPGAs, digital design, quantization, or anything at the hardware-software boundary. Feel free to reach out!
+Always happy to chat about digital design, FPGAs, machine learning or anything at the hardware-software boundary. Feel free to reach out!
