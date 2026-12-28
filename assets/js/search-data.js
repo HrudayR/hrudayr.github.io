@@ -419,6 +419,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/jigsaw_puzzle_solver/";
+            },},{id: "projects-low-power-snn-hardware-for-neural-signal-compression",
+          title: 'Low-Power SNN Hardware for Neural Signal Compression',
+          description: "MSc thesis work. Ongoing.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/snn_thesis/";
             },},{id: "projects-real-time-posterization-filter-on-fpga",
           title: 'Real-Time Posterization Filter on FPGA',
           description: "",
