@@ -3,7 +3,7 @@ layout: page
 title: Automated Jigsaw Puzzle Solver
 description:
 img: assets/img/puzzle_pieces.png
-importance: 3
+importance: 4
 category: work
 ---
 

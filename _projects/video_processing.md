@@ -3,7 +3,7 @@ layout: page
 title: Real-Time Posterization Filter on FPGA
 description:
 img: assets/img/video_thumbnail.png
-importance: 2
+importance: 3
 category: work
 ---
 

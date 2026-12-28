@@ -3,7 +3,7 @@ layout: page
 title: Energy-Efficient FFT Accelerator
 description:
 img: assets/img/fft_layout.png
-importance: 1
+importance: 2
 category: work
 ---
 
